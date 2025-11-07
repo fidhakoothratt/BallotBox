@@ -1,12 +1,13 @@
 // src/components/UserDashboard/UserDashboard.js
 import React from 'react';
 import './UserDashboard.css';
-
+import ActiveElections from '../UserActiveElection/UserActiveElection';
+import UpcomingElections from '../UserUpcomingElection/UserUpcomingElection';
 function UserDashboard() {
   return (
     <div className="user-dashboard">
       <div className="dashboard-header">
-        <h1>Welcome to Your Dashboard</h1>
+        <h1>Ballot Box</h1>
         <p>Manage your elections and voting activities</p>
       </div>
 
@@ -25,8 +26,11 @@ function UserDashboard() {
           <div className="stat-number">15</div>
         </div>
       </div>
-
       {/* Rest of your dashboard components */}
+       <div className="dashboard-header">
+        <p>Active Elections</p>
+      </div>
+      <ActiveElections/>
     </div>
   );
 }

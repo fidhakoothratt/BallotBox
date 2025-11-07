@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import './BallotBoxLogin.css';
+import { Link, useLocation } from 'react-router-dom';
+
 
 function BallotBoxLogin() {
   const [formData, setFormData] = useState({
@@ -7,6 +9,9 @@ function BallotBoxLogin() {
     password: ''
   });
   const [isLoading, setIsLoading] = useState(false);
+
+  const location = useLocation();
+
 
   const handleChange = (e) => {
     setFormData({
@@ -18,10 +23,10 @@ function BallotBoxLogin() {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setIsLoading(true);
-    
+
     // Simulate API call
     await new Promise(resolve => setTimeout(resolve, 1500));
-    
+
     console.log('Login Data:', formData);
     setIsLoading(false);
   };
@@ -38,7 +43,7 @@ function BallotBoxLogin() {
       </div>
 
       {/* Main Content */}
-      <div className="login-container">
+      <div className="login-container glass-entrance">
         {/* Futuristic Header */}
         <div className="login-header">
           <div className="hologram-logo">
@@ -46,7 +51,7 @@ function BallotBoxLogin() {
             <div className="logo-ring"></div>
             <div className="logo-glow"></div>
           </div>
-        
+
         </div>
 
         {/* Compact Login Box */}
@@ -57,7 +62,7 @@ function BallotBoxLogin() {
               <div className="indicator active"></div>
               <div className="indicator ready"></div>
             </div>
-            <div className="box-title">SYSTEM LOGIN</div>
+            <div className="box-title">VOTER LOGIN</div>
           </div>
 
           <form onSubmit={handleSubmit} className="login-form">
@@ -102,17 +107,25 @@ function BallotBoxLogin() {
             </div>
 
             <div className="form-options">
+              <Link
+                to="/signup"
+                className={` cyber-link ${location.pathname === '/login' ? 'active' : ''}` }
+              >
+                REGISTER ACCOUNT
+              </Link>
             
-              <a href="#forgot" className="cyber-link">KEY RECOVERY</a>
+              <a href="#forgot" className="cyber-link">FORGOT PASSWORD</a>
             </div>
 
-            <button 
-              type="submit" 
+
+
+            <button
+              type="submit"
               className={`login-btn ${isLoading ? 'loading' : ''}`}
               disabled={isLoading}
             >
               <span className="btn-text">
-                {isLoading ? 'INITIATING...' : 'AUTHENTICATE'}
+                {isLoading ? 'INITIATING...' : 'LOGIN'}
               </span>
               <div className="btn-glow"></div>
               <div className="btn-progress"></div>
@@ -120,8 +133,9 @@ function BallotBoxLogin() {
           </form>
         </div>
 
+
         {/* System Status */}
-    
+
       </div>
 
       {/* Floating Particles */}

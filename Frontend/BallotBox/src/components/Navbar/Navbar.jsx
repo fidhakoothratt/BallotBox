@@ -32,13 +32,13 @@ function Navbar() {
           >
             Home
           </Link>
-          <Link 
+          {/* <Link 
             to="/login" 
             className={`nav-link ${location.pathname === '/login' ? 'active' : ''}`}
             onClick={closeMenu}
           >
             Login
-          </Link>
+          </Link> */}
           <a href="#features" className="nav-link" onClick={closeMenu}>
             Features
           </a>
@@ -47,12 +47,16 @@ function Navbar() {
           </a>
           
           <div className="nav-buttons">
-            <Link to="/login" className="nav-login-btn" onClick={closeMenu}>
-              Sign In
-            </Link>
+             <Link 
+            to="/login" 
+            className={`nav-link ${location.pathname === '/login' ? 'active' : ''}`}
+            onClick={closeMenu}
+          >
             <button className="nav-signup-btn">
               Get Started
             </button>
+          </Link>
+            
           </div>
         </div>
 

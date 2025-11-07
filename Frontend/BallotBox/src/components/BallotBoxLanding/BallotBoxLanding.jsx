@@ -15,11 +15,6 @@ const BallotBoxLanding = () => {
       description: 'Military-grade encryption ensures your votes remain confidential and tamper-proof'
     },
     {
-      icon: '⚡',
-      title: 'Lightning Fast',
-      description: 'Vote in seconds with our optimized platform and real-time results'
-    },
-    {
       icon: '📱',
       title: 'Mobile Friendly',
       description: 'Accessible on any device with a seamless responsive experience'
@@ -55,7 +50,7 @@ const BallotBoxLanding = () => {
             <div className="hero-buttons">
               <button className="cta-primary">Start Voting</button>
               <button className="cta-secondary">
-                <span>Watch Demo</span>
+                <span>Add yourself in Voter List</span>
                 <div className="play-icon">▶</div>
               </button>
             </div>
@@ -148,7 +143,6 @@ const BallotBoxLanding = () => {
                 <div className="step-number">0{index + 1}</div>
                 <div className="step-content">
                   <h3>{step}</h3>
-                  <p>Simple and straightforward process</p>
                 </div>
                 {index < steps.length - 1 && <div className="step-connector"></div>}
               </div>
@@ -201,7 +195,7 @@ const BallotBoxLanding = () => {
             </div>
           </div>
           <div className="footer-bottom">
-            <p>&copy; 2024 Ballot Box. All rights reserved.</p>
+            <p>&copy; 2025 Ballot Box. All rights reserved.</p>
           </div>
         </div>
       </footer>

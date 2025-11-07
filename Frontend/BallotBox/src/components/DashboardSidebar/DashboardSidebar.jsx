@@ -59,7 +59,7 @@ function DashboardSidebar({ isOpen, onClose }) {
       
       <aside className={`dashboard-sidebar ${isOpen ? 'open' : ''}`}>
         <div className="sidebar-header">
-          <h3>Navigation</h3>
+          <h3>USER</h3>
           <button className="sidebar-close" onClick={onClose}>
             ×
           </button>

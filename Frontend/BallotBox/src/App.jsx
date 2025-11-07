@@ -5,6 +5,7 @@ import BallotBoxLogin from './components/BallotBoxLogin/BallotBoxLogin';
 import Layout from './components/Layout/Layout';
 import DashboardLayout from './components/DashboardLayout/DashboardLayout';
 import UserDashboard from './components/UserDashboard/UserDashboard';
+import StudentRegistration from './components/StudentRegistration/StudentRegistration';
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
           <Route path="/" element={<Layout />}>
             <Route index element={<BallotBoxLanding />} />
             <Route path="/login" element={<BallotBoxLogin />} />
+            <Route path="/signup" element={<StudentRegistration />} />
           </Route>
           
           {/* Dashboard routes with DashboardLayout */}
